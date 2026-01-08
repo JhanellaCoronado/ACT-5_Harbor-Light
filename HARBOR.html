@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Harbor Light Community Center</title>
+
+    <!-- Google Fonts for a polished look -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f5f1ea; /* beige background */
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 50px auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 14px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+            text-align: center;
+        }
+
+        header {
+            border-bottom: 4px solid #f4b400; /* yellow accent */
+            margin-bottom: 20px;
+        }
+
+        .center-and-space-content {
+            text-align: center;
+            padding: 10px;
+        }
+
+        img.logo {
+            width: 120px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            color: #1e90ff; /* blue */
+            margin-bottom: 5px;
+        }
+
+        nav {
+            background-color: #1e90ff;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        hr {
+            border: none;
+            height: 2px;
+            background-color: #f4b400;
+            margin: 30px 0;
+        }
+
+        main {
+            text-align: left;
+        }
+
+        section {
+            margin-bottom: 30px;
+            background-color: #fafafa;
+            padding: 20px;
+            border-left: 6px solid #1e90ff;
+            border-radius: 6px;
+        }
+
+        h2 {
+            color: #1e90ff;
+            font-weight: 600;
+        }
+
+        img.content-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        .banner img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        footer {
+            background-color: #1e90ff;
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        footer a {
+            color: #ffe599;
+            font-weight: 500;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 1.7;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <header>
+        <div class="center-and-space-content">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.xcT6vN17ZQU_FXo5n--jDgHaHb?rs=1&pid=ImgDetMain&o=7&rm=3"
+                 alt="Harbor Light Community Center Logo"
+                 class="logo">
+            <h1>Harbor Light Community Center</h1>
+            <p>Welcome to Harbor Light Community Center</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav role="navigation">
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Decorative banner -->
+    <div class="banner">
+        <img src="https://img.freepik.com/premium-vector/bustling-community-center-offering-resources-support-help-those-need-highlighting-social-responsibility_507704-15984.jpg"
+             alt=""
+             aria-hidden="true">
+    </div>
+
+    <main>
+
+        <!-- About -->
+        <section id="about">
+            <h2>About Us</h2>
+            <p>
+                The Harbor Light Community Center has been at the heart of our community for over 30 years,
+                providing programs and services that support learning, wellness, and meaningful connections
+                among residents of all ages.
+            </p>
+            <img src="https://img.freepik.com/premium-vector/community-center-buzzing-with-activity-as-families-participate-fun-handson-activities-learn_216520-37312.jpg"
+                 alt="Community Center People"
+                 class="content-image">
+        </section>
+
+        <hr>
+
+        <!-- Services -->
+        <section id="services">
+            <h2>Our Services</h2>
+            <p>
+                From educational workshops and sports leagues to wellness programs and creative art classes,
+                our services are designed to meet the diverse needs of individuals and families in our community.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Events with Schema.org -->
+        <section id="events" itemscope itemtype="http://schema.org/Event">
+            <h2>Join Our Events</h2>
+            <p itemprop="description">
+                Our community center hosts engaging events throughout the year that bring people together
+                for fun, learning, and shared experiences.
+            </p>
+            <p>
+                <strong>Annual Summer Festival</strong><br>
+                Starts:
+                <time itemprop="startDate" datetime="2050-07-20">July 20, 2050</time>
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h2 id="contact">Contact Us</h2>
+        <p>
+            Have questions or want to get involved?
+            Email us at <a href="mailto:info@harborlight.com">info@harborlight.com</a>.
+        </p>
+        <p>© 2050 Harbor Light Community Center</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
